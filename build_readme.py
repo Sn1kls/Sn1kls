@@ -16,7 +16,7 @@ SECTION = re.compile(r"(<!-- recent_start -->\n).*?(<!-- recent_end -->)", re.DO
 
 
 def fetch_merged_pull_requests() -> list[dict]:
-    query = f"is:pr is:merged is:public author:{USER} user:{USER} -repo:{USER}/{USER}"
+    query = f"is:pr is:merged is:public author:{USER} -repo:{USER}/{USER}"
     params = urllib.parse.urlencode({"q": query, "sort": "updated", "order": "desc", "per_page": 30})
     request = urllib.request.Request(f"https://api.github.com/search/issues?{params}")
     request.add_header("Accept", "application/vnd.github+json")
@@ -43,10 +43,12 @@ def fetch_merged_pull_requests() -> list[dict]:
 def render(pull_requests: list[dict]) -> str:
     lines = []
     for pull_request in pull_requests:
-        repository = pull_request["repository_url"].rsplit("/", 1)[-1]
+        # owner/name; my own repositories show just the name.
+        full_name = "/".join(pull_request["repository_url"].rsplit("/", 2)[-2:])
+        repository = full_name.removeprefix(f"{USER}/")
         merged = datetime.fromisoformat(pull_request["pull_request"]["merged_at"].replace("Z", "+00:00"))
         lines.append(
-            f"- [{repository}](https://github.com/{USER}/{repository}): "
+            f"- [{repository}](https://github.com/{full_name}): "
             f"[{pull_request['title']}]({pull_request['html_url']}), {merged:%d %b %Y}"
         )
     return "\n".join(lines) + "\n"
