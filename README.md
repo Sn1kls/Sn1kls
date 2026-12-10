@@ -17,9 +17,9 @@
 ### Recently shipped
 
 <!-- recent_start -->
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [chore: release 0.19.6](https://github.com/Sn1kls/lyampochka-bot/pull/132), 10 Dec 2026
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [fix(khmelnytskyi): skip an empty interval like «22:00-22:00» in additional hours](https://github.com/Sn1kls/lyampochka-bot/pull/131), 10 Dec 2026
 - [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [feat(account): act as a YouTube brand account (channel)](https://github.com/AratKruglik/ruta-wave/pull/220), 01 Dec 2026
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [chore: release 0.19.5](https://github.com/Sn1kls/lyampochka-bot/pull/127), 30 Nov 2026
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [fix(khmelnytskyi): read intervals with spaces around the dash](https://github.com/Sn1kls/lyampochka-bot/pull/126), 30 Nov 2026
 <!-- recent_end -->
 
 <sub>This list updates itself every day from my merged pull requests in public repos ([build_readme.py](build_readme.py), run by GitHub Actions).</sub>
