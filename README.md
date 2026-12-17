@@ -17,8 +17,8 @@
 ### Recently shipped
 
 <!-- recent_start -->
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [fix(telegram): refuse duplicate addresses and tell same-named ones apart](https://github.com/Sn1kls/lyampochka-bot/pull/154), 17 Dec 2026
 - [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat(volyn): alert the admin when the outages snapshot goes stale](https://github.com/Sn1kls/lyampochka-bot/pull/152), 16 Dec 2026
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat(router): remind to switch the router to a powerbank, and tell agents (pilot)](https://github.com/Sn1kls/lyampochka-bot/pull/150), 16 Dec 2026
 - [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [feat(account): act as a YouTube brand account (channel)](https://github.com/AratKruglik/ruta-wave/pull/220), 01 Dec 2026
 <!-- recent_end -->
 
