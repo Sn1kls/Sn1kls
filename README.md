@@ -17,9 +17,9 @@
 ### Recently shipped
 
 <!-- recent_start -->
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat: push Khmelnytskyi outages, asked per building](https://github.com/Sn1kls/lyampochka-bot/pull/168), 19 Dec 2026
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [docs(khmelnytskyi): research the current outages list](https://github.com/Sn1kls/lyampochka-bot/pull/167), 19 Dec 2026
 - [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [fix(calls): ignore the system Now Playing UI's audio tap](https://github.com/AratKruglik/ruta-wave/pull/278), 18 Dec 2026
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat: add an address or just a queue](https://github.com/Sn1kls/lyampochka-bot/pull/165), 17 Dec 2026
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat: check Volyn and Lviv outages every 5 minutes](https://github.com/Sn1kls/lyampochka-bot/pull/163), 17 Dec 2026
 <!-- recent_end -->
 
 <sub>This list updates itself every day from my merged pull requests in public repos ([build_readme.py](build_readme.py), run by GitHub Actions).</sub>
