@@ -17,6 +17,7 @@
 ### Recently shipped
 
 <!-- recent_start -->
+- [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [fix(auth): log failures of the old-identifier store cleanup (#66)](https://github.com/AratKruglik/ruta-wave/pull/283), 20 Dec 2026
 - [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat: push Khmelnytskyi outages, asked per building](https://github.com/Sn1kls/lyampochka-bot/pull/168), 19 Dec 2026
 - [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [docs(khmelnytskyi): research the current outages list](https://github.com/Sn1kls/lyampochka-bot/pull/167), 19 Dec 2026
 - [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [fix(calls): ignore the system Now Playing UI's audio tap](https://github.com/AratKruglik/ruta-wave/pull/278), 18 Dec 2026
