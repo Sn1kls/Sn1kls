@@ -17,9 +17,9 @@
 ### Recently shipped
 
 <!-- recent_start -->
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [fix: trust an old Kyiv oblast file while its mirror keeps running](https://github.com/Sn1kls/lyampochka-bot/pull/171), 21 Dec 2026
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [fix(ci): derive the AI review verdict and counts from its findings](https://github.com/Sn1kls/lyampochka-bot/pull/175), 25 Dec 2026
+- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [chore: bring agent instructions up to date, review deletion-only PRs](https://github.com/Sn1kls/lyampochka-bot/pull/174), 25 Dec 2026
 - [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [fix(auth): log failures of the old-identifier store cleanup (#66)](https://github.com/AratKruglik/ruta-wave/pull/283), 20 Dec 2026
-- [lyampochka-bot](https://github.com/Sn1kls/lyampochka-bot): [feat: push Khmelnytskyi outages, asked per building](https://github.com/Sn1kls/lyampochka-bot/pull/168), 19 Dec 2026
 - [AratKruglik/ruta-wave](https://github.com/AratKruglik/ruta-wave): [fix(calls): ignore the system Now Playing UI's audio tap](https://github.com/AratKruglik/ruta-wave/pull/278), 18 Dec 2026
 <!-- recent_end -->
 
